@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StudyBuddy - SPA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">SB</div>
+      <div class="brand-text">
+        <h1 class="app-title">StudyBuddy</h1>
+        <p class="app-subtitle">مخطط طالب + عادات + موارد</p>
+      </div>
+    </div>
+
+    <button class="hamburger" id="hamburgerBtn" aria-label="فتح القائمة">☰</button>
+
+    <nav class="nav" id="nav">
+      <a href="#" class="nav-link active" data-target="dashboard">Dashboard</a>
+      <a href="#" class="nav-link" data-target="tasks">Tasks</a>
+      <a href="#" class="nav-link" data-target="habits">Habits</a>
+      <a href="#" class="nav-link" data-target="resources">Resources</a>
+      <a href="#" class="nav-link" data-target="settings">Settings / About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Dashboard -->
+    <section id="dashboard" class="section">
+      <h2 class="section-title">Dashboard</h2>
+
+      <div class="grid cards">
+        <div class="card">
+          <h3 class="card-title">المهام القريبة</h3>
+          <p class="big-number" id="dashSoon">0</p>
+          <p class="muted">خلال 3 أيام</p>
+        </div>
+        <div class="card">
+          <h3 class="card-title">المهام المكتملة</h3>
+          <p class="big-number" id="dashCompleted">0</p>
+          <p class="muted">من إجمالي المهام</p>
+        </div>
+        <div class="card">
+          <h3 class="card-title">إنجاز العادات</h3>
+          <p class="big-number" id="dashHabitsOk">0</p>
+          <p class="muted">عادات حققت الهدف هذا الأسبوع</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="row-between">
+          <h3 class="card-title">نسبة إنجاز المهام</h3>
+          <span class="muted" id="dashProgressLabel">0%</span>
+        </div>
+        <div class="progress">
+          <div class="progress-bar" id="dashProgressBar" style="width:0%"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="row-between">
+          <h3 class="card-title">Today</h3>
+          <span class="muted">المستحق اليوم أو خلال يومين</span>
+        </div>
+        <ul class="list" id="dashTodayList">
+          <!-- dynamic -->
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">إضافة سريعة (Task)</h3>
+        <form id="quickTaskForm" class="form">
+          <div class="form-row">
+            <label>العنوان *</label>
+            <input type="text" id="quickTitle" placeholder="مثال: واجب JS" required />
+          </div>
+          <div class="form-row">
+            <label>تاريخ التسليم *</label>
+            <input type="date" id="quickDue" required />
+          </div>
+          <button class="btn" type="submit">إضافة</button>
+          <p class="form-error" id="quickErr" hidden>تحقق من العنوان والتاريخ</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Tasks -->
+    <section id="tasks" class="section hidden">
+      <h2 class="section-title">Tasks</h2>
+
+      <div class="card">
+        <h3 class="card-title" id="taskFormTitle">إضافة مهمة</h3>
+        <form id="taskForm" class="form">
+          <div class="grid two">
+            <div class="form-row">
+              <label>Title *</label>
+              <input type="text" id="tTitle" required />
+            </div>
+            <div class="form-row">
+              <label>Due Date *</label>
+              <input type="date" id="tDue" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label>Description</label>
+            <textarea id="tDesc" rows="3" placeholder="اختياري..."></textarea>
+          </div>
+
+          <div class="grid three">
+            <div class="form-row">
+              <label>Priority *</label>
+              <select id="tPriority" required>
+                <option value="Low">Low</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="High">High</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label>Category</label>
+              <input type="text" id="tCategory" placeholder="مثال: جامعة / شغل" />
+            </div>
+            <div class="form-row">
+              <label>&nbsp;</label>
+              <button class="btn" type="submit" id="taskSubmitBtn">Add</button>
+            </div>
+          </div>
+
+          <p class="form-error" id="taskErr" hidden>الرجاء تعبئة الحقول الإلزامية بشكل صحيح.</p>
+          <p class="muted tiny">* ملاحظة: التعديل يتم من نفس النموذج (زر Add يتحول إلى Save).</p>
+        </form>
+      </div>
+
+      <div class="card">
+        <div class="controls">
+          <div class="control">
+            <label>Filter</label>
+            <select id="filterStatus">
+              <option value="all" selected>All</option>
+              <option value="active">Active</option>
+              <option value="completed">Completed</option>
+            </select>
+          </div>
+
+          <div class="control">
+            <label>Category</label>
+            <input type="text" id="filterCategory" placeholder="اكتب فئة..." />
+          </div>
+
+          <div class="control">
+            <label>Sort</label>
+            <select id="sortBy">
+              <option value="dueDate" selected>Due Date</option>
+              <option value="priority">Priority</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid cards" id="tasksList">
+        <!-- dynamic -->
+      </div>
+      <p class="muted" id="tasksEmpty" hidden>لا توجد مهام حاليًا.</p>
+    </section>
+
+    <!-- Habits -->
+    <section id="habits" class="section hidden">
+      <h2 class="section-title">Habits</h2>
+
+      <div class="card">
+        <h3 class="card-title">إضافة عادة</h3>
+        <form id="habitForm" class="form">
+          <div class="grid two">
+            <div class="form-row">
+              <label>اسم العادة *</label>
+              <input type="text" id="hName" required />
+            </div>
+            <div class="form-row">
+              <label>Goal (1-7) *</label>
+              <input type="number" id="hGoal" min="1" max="7" value="3" required />
+            </div>
+          </div>
+          <button class="btn" type="submit">Add Habit</button>
+          <p class="form-error" id="habitErr" hidden>الرجاء إدخال اسم صحيح وهدف بين 1 و 7.</p>
+        </form>
+      </div>
+
+      <div class="card">
+        <div class="row-between">
+          <h3 class="card-title">Weekly Summary</h3>
+          <span class="muted" id="weekLabel">الأسبوع الحالي</span>
+        </div>
+        <p class="muted" id="habitsSummary">0 / 0</p>
+      </div>
+
+      <div class="grid cards" id="habitsList">
+        <!-- dynamic -->
+      </div>
+      <p class="muted" id="habitsEmpty" hidden>لا توجد عادات.</p>
+      <p class="muted tiny">الأيام: السبت → الجمعة (Sat–Fri)</p>
+    </section>
+
+    <!-- Resources -->
+    <section id="resources" class="section hidden">
+      <h2 class="section-title">Resources</h2>
+
+      <div class="card">
+        <div class="controls">
+          <div class="control">
+            <label>Search</label>
+            <input type="text" id="resSearch" placeholder="ابحث..." />
+          </div>
+          <div class="control">
+            <label>Category</label>
+            <select id="resCategory">
+              <option value="all" selected>All</option>
+            </select>
+          </div>
+        </div>
+        <p class="muted tiny">⭐ المفضلة محفوظة في الجهاز (localStorage)</p>
+      </div>
+
+      <div class="card" id="resLoading">Loading...</div>
+      <div class="card hidden" id="resError">تعذر تحميل resources.json (تأكد أنك تشغل المشروع عبر Live Server).</div>
+
+      <div class="grid cards hidden" id="resourcesList">
+        <!-- dynamic -->
+      </div>
+      <p class="muted hidden" id="resourcesEmpty">لا توجد نتائج.</p>
+    </section>
+
+    <!-- Settings / About -->
+    <section id="settings" class="section hidden">
+      <h2 class="section-title">Settings / About</h2>
+
+      <div class="card">
+        <h3 class="card-title">Theme</h3>
+        <div class="row-between">
+          <p class="muted">تبديل الوضع (Light/Dark)</p>
+          <button class="btn secondary" id="themeBtn" type="button">Toggle</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">Reset Data</h3>
+        <p class="muted">يمسح المهام + العادات + المفضلة + الإعدادات من localStorage.</p>
+        <button class="btn danger" id="resetBtn" type="button">Reset</button>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">About</h3>
+        <p>هذا مشروع SPA بسيط لمساعدة الطالب في تنظيم المهام والعادات وحفظ الموارد.</p>
+        <p class="muted">Student: <strong>Abdullah Abushanab</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="muted tiny">SDEV 2105 - Web 1 (Client) • SPA StudyBuddy</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

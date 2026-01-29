@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "title": "MDN JavaScript Guide",
+    "category": "JavaScript",
+    "link": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+    "description": "دليل شامل لجافاسكربت (أساسيات + أمثلة)."
+  },
+  {
+    "id": 2,
+    "title": "MDN localStorage",
+    "category": "JavaScript",
+    "link": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+    "description": "شرح localStorage مع أمثلة بسيطة."
+  },
+  {
+    "id": 3,
+    "title": "CSS Flexbox (MDN)",
+    "category": "CSS",
+    "link": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout/Basic_concepts_of_flexbox",
+    "description": "مفاهيم Flexbox بسرعة."
+  },
+  {
+    "id": 4,
+    "title": "CSS Grid (MDN)",
+    "category": "CSS",
+    "link": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout",
+    "description": "أساسيات Grid."
+  },
+  {
+    "id": 5,
+    "title": "HTML Semantic Elements",
+    "category": "HTML",
+    "link": "https://developer.mozilla.org/en-US/docs/Glossary/Semantics",
+    "description": "ليش نستخدم header/nav/main/section/footer؟"
+  },
+  {
+    "id": 6,
+    "title": "JavaScript Dates",
+    "category": "JavaScript",
+    "link": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date",
+    "description": "تعامل مع التواريخ والمقارنة."
+  },
+  {
+    "id": 7,
+    "title": "Fetch API (MDN)",
+    "category": "JavaScript",
+    "link": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API",
+    "description": "تحميل JSON من ملف باستخدام fetch."
+  },
+  {
+    "id": 8,
+    "title": "Form Validation Basics",
+    "category": "HTML",
+    "link": "https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation",
+    "description": "تحقق بسيط من إدخالات النماذج."
+  },
+  {
+    "id": 9,
+    "title": "Event Delegation",
+    "category": "JavaScript",
+    "link": "https://javascript.info/event-delegation",
+    "description": "تفويض الأحداث داخل قائمة عناصر."
+  },
+  {
+    "id": 10,
+    "title": "You Don't Know JS (book)",
+    "category": "JavaScript",
+    "link": "https://github.com/getify/You-Dont-Know-JS",
+    "description": "كتاب مجاني (مو ضروري كله) - مفيد للفهم."
+  },
+  {
+    "id": 11,
+    "title": "Color Contrast Checker",
+    "category": "Tools",
+    "link": "https://webaim.org/resources/contrastchecker/",
+    "description": "فحص تباين الألوان لتصميم أوضح."
+  },
+  {
+    "id": 12,
+    "title": "JSON Formatter",
+    "category": "Tools",
+    "link": "https://jsonformatter.org/",
+    "description": "تنسيق ملف JSON بشكل مرتب."
+  }
+]
