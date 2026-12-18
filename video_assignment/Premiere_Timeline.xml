@@ -1,0 +1,348 @@
+<?xml version="1.0" ?>
+<xmeml version="4">
+    <project>
+        <name>Assignment1_Nature_Animation_Edit</name>
+        <children>
+            <sequence id="sequence-1">
+                <name>Assignment1_Nature_Animation_Edit</name>
+                <duration>966</duration>
+                <rate>
+                    <timebase>30</timebase>
+                    <ntsc>FALSE</ntsc>
+                </rate>
+                <media>
+                    <video>
+                        <format/>
+                        <track>
+                            <clipitem frameBlend="FALSE" id="clipitem-1">
+                                <file id="file-1">
+                                    <pathurl>Videos_Used/03_cycles_demoreel.mp4</pathurl>
+                                    <name>03_cycles_demoreel.mp4</name>
+                                    <rate>
+                                        <timebase>30</timebase>
+                                        <ntsc>FALSE</ntsc>
+                                    </rate>
+                                    <duration>2556</duration>
+                                    <timecode>
+                                        <rate>
+                                            <timebase>30</timebase>
+                                            <ntsc>FALSE</ntsc>
+                                        </rate>
+                                        <string>00:00:00:00</string>
+                                        <frame>0</frame>
+                                        <displayformat>NDF</displayformat>
+                                    </timecode>
+                                    <media>
+                                        <video/>
+                                        <audio/>
+                                    </media>
+                                </file>
+                                <name>01_03_cycles_demoreel</name>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <duration>117</duration>
+                                <start>0</start>
+                                <end>-1</end>
+                                <in>1170</in>
+                                <out>1299</out>
+                            </clipitem>
+                            <transitionitem>
+                                <start>105</start>
+                                <end>129</end>
+                                <alignment>center</alignment>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <effect>
+                                    <name>Cross Dissolve</name>
+                                    <effectid>Cross Dissolve</effectid>
+                                    <effecttype>transition</effecttype>
+                                    <mediatype>video</mediatype>
+                                </effect>
+                            </transitionitem>
+                            <clipitem frameBlend="FALSE" id="clipitem-2">
+                                <file id="file-1"/>
+                                <name>02_03_cycles_demoreel</name>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <duration>117</duration>
+                                <start>-1</start>
+                                <end>-1</end>
+                                <in>858</in>
+                                <out>999</out>
+                            </clipitem>
+                            <transitionitem>
+                                <start>222</start>
+                                <end>246</end>
+                                <alignment>center</alignment>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <effect>
+                                    <name>Cross Dissolve</name>
+                                    <effectid>Cross Dissolve</effectid>
+                                    <effecttype>transition</effecttype>
+                                    <mediatype>video</mediatype>
+                                </effect>
+                            </transitionitem>
+                            <clipitem frameBlend="FALSE" id="clipitem-3">
+                                <file id="file-1"/>
+                                <name>03_03_cycles_demoreel</name>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <duration>147</duration>
+                                <start>-1</start>
+                                <end>-1</end>
+                                <in>1308</in>
+                                <out>1479</out>
+                            </clipitem>
+                            <transitionitem>
+                                <start>369</start>
+                                <end>393</end>
+                                <alignment>center</alignment>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <effect>
+                                    <name>Cross Dissolve</name>
+                                    <effectid>Cross Dissolve</effectid>
+                                    <effecttype>transition</effecttype>
+                                    <mediatype>video</mediatype>
+                                </effect>
+                            </transitionitem>
+                            <clipitem frameBlend="FALSE" id="clipitem-4">
+                                <file id="file-2">
+                                    <pathurl>Videos_Used/02_sintel_trailer.mp4</pathurl>
+                                    <name>02_sintel_trailer.mp4</name>
+                                    <rate>
+                                        <timebase>30</timebase>
+                                        <ntsc>FALSE</ntsc>
+                                    </rate>
+                                    <duration>1566</duration>
+                                    <timecode>
+                                        <rate>
+                                            <timebase>30</timebase>
+                                            <ntsc>FALSE</ntsc>
+                                        </rate>
+                                        <string>00:00:00:00</string>
+                                        <frame>0</frame>
+                                        <displayformat>NDF</displayformat>
+                                    </timecode>
+                                    <media>
+                                        <video/>
+                                        <audio/>
+                                    </media>
+                                </file>
+                                <name>04_02_sintel_trailer</name>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <duration>177</duration>
+                                <start>-1</start>
+                                <end>-1</end>
+                                <in>648</in>
+                                <out>849</out>
+                            </clipitem>
+                            <transitionitem>
+                                <start>546</start>
+                                <end>570</end>
+                                <alignment>center</alignment>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <effect>
+                                    <name>Cross Dissolve</name>
+                                    <effectid>Cross Dissolve</effectid>
+                                    <effecttype>transition</effecttype>
+                                    <mediatype>video</mediatype>
+                                </effect>
+                            </transitionitem>
+                            <clipitem frameBlend="FALSE" id="clipitem-5">
+                                <file id="file-2"/>
+                                <name>05_02_sintel_trailer</name>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <duration>174</duration>
+                                <start>-1</start>
+                                <end>-1</end>
+                                <in>858</in>
+                                <out>1056</out>
+                            </clipitem>
+                            <transitionitem>
+                                <start>720</start>
+                                <end>744</end>
+                                <alignment>center</alignment>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <effect>
+                                    <name>Cross Dissolve</name>
+                                    <effectid>Cross Dissolve</effectid>
+                                    <effecttype>transition</effecttype>
+                                    <mediatype>video</mediatype>
+                                </effect>
+                            </transitionitem>
+                            <clipitem frameBlend="FALSE" id="clipitem-6">
+                                <file id="file-3">
+                                    <pathurl>Videos_Used/01_bigbuckbunny_trailer.mp4</pathurl>
+                                    <name>01_bigbuckbunny_trailer.mp4</name>
+                                    <rate>
+                                        <timebase>30</timebase>
+                                        <ntsc>FALSE</ntsc>
+                                    </rate>
+                                    <duration>990</duration>
+                                    <timecode>
+                                        <rate>
+                                            <timebase>30</timebase>
+                                            <ntsc>FALSE</ntsc>
+                                        </rate>
+                                        <string>00:00:00:00</string>
+                                        <frame>0</frame>
+                                        <displayformat>NDF</displayformat>
+                                    </timecode>
+                                    <media>
+                                        <video/>
+                                        <audio/>
+                                    </media>
+                                </file>
+                                <name>06_01_bigbuckbunny_trailer</name>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <duration>57</duration>
+                                <start>-1</start>
+                                <end>-1</end>
+                                <in>738</in>
+                                <out>819</out>
+                            </clipitem>
+                            <transitionitem>
+                                <start>777</start>
+                                <end>801</end>
+                                <alignment>center</alignment>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <effect>
+                                    <name>Cross Dissolve</name>
+                                    <effectid>Cross Dissolve</effectid>
+                                    <effecttype>transition</effecttype>
+                                    <mediatype>video</mediatype>
+                                </effect>
+                            </transitionitem>
+                            <clipitem frameBlend="FALSE" id="clipitem-7">
+                                <file id="file-1"/>
+                                <name>07_03_cycles_demoreel</name>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <duration>60</duration>
+                                <start>-1</start>
+                                <end>-1</end>
+                                <in>1698</in>
+                                <out>1782</out>
+                            </clipitem>
+                            <transitionitem>
+                                <start>837</start>
+                                <end>861</end>
+                                <alignment>center</alignment>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <effect>
+                                    <name>Cross Dissolve</name>
+                                    <effectid>Cross Dissolve</effectid>
+                                    <effecttype>transition</effecttype>
+                                    <mediatype>video</mediatype>
+                                </effect>
+                            </transitionitem>
+                            <clipitem frameBlend="FALSE" id="clipitem-8">
+                                <file id="file-2"/>
+                                <name>08_02_sintel_trailer</name>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <rate>
+                                    <timebase>30</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <duration>117</duration>
+                                <start>-1</start>
+                                <end>966</end>
+                                <in>1068</in>
+                                <out>1197</out>
+                            </clipitem>
+                        </track>
+                    </video>
+                    <audio>
+                        <track>
+                            <clipitem id="clipitem-1"/>
+                            <clipitem id="clipitem-2"/>
+                            <clipitem id="clipitem-3"/>
+                            <clipitem id="clipitem-4"/>
+                            <clipitem id="clipitem-5"/>
+                            <clipitem id="clipitem-6"/>
+                            <clipitem id="clipitem-7"/>
+                            <clipitem id="clipitem-8"/>
+                        </track>
+                    </audio>
+                </media>
+                <timecode>
+                    <rate>
+                        <timebase>30</timebase>
+                        <ntsc>FALSE</ntsc>
+                    </rate>
+                    <string>00:00:00:00</string>
+                    <frame>0</frame>
+                    <displayformat>NDF</displayformat>
+                </timecode>
+            </sequence>
+        </children>
+    </project>
+</xmeml>

@@ -1,0 +1,5 @@
+Source videos (downloaded from https://download.blender.org):
+ - Big Buck Bunny trailer (1080p)  (c) Blender Foundation | peach.blender.org  - CC BY 3.0
+ - Sintel trailer (1080p)          (c) Blender Foundation | durian.blender.org - CC BY 3.0
+ - Cycles Demo Reel 2015           (c) Blender Foundation and contributing artists
+Files in Videos_Used/ are the same videos converted to MP4 (H.264, 1920x1080, 30 fps) so Premiere Pro can import them.
